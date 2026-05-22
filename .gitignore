@@ -1,0 +1,14 @@
+# Chặn các file cấu hình bảo mật của Google Cloud
+*.json
+credentials/
+.gcp/
+
+# Chặn các file môi trường ảo của Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Chặn các file rác của hệ điều hành
+.DS_Store
+Thumbs.db
